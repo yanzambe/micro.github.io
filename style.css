@@ -1,0 +1,100 @@
+h1{
+    color: chocolate;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+p {
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h3{
+   font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif; 
+}
+h2{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+h4,ul{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div{
+    display: inline-block;
+    text-align: center;
+
+}
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    background-color: #2a9d8f;
+}
+
+
+header {
+    background-color: #f4a261; 
+}
+
+
+nav {
+    display: inline-block;
+    width: 80%;
+    background-color: #9782d0; 
+}
+nav img {
+    width: 10%;
+}
+
+
+main {
+    background-color: #d6de70;
+    font-size: 20px;
+    display: grid;
+    grid-template-columns: 30% 25% 30%;
+    justify-content: center;
+
+}
+
+
+footer {
+    background-color: #2a9d8f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+h1 {
+    text-align: center;
+    font-family: 'Verdana', sans-serif;
+    color: chocolate;
+}
+
+
+p {
+    line-height: 1.6;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 40%); /* Deux colonnes avec 40% chacune */
+    gap: 10px; /* Ajoutez de l'espacement entre les éléments */
+}
+.grid img {
+    width: 100%;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Deux colonnes de taille égale */
+    justify-content: space-between; /* Espacement entre les colonnes */
+    align-items: center; /* Alignement centré */
+    row-gap: 20px; /* Espacement entre les lignes */
+}
+.flex {
+    display: flex;
+    flex-wrap: wrap; /* Permet aux éléments de se répartir sur plusieurs lignes */
+    justify-content: space-around; /* Distribue l'espace autour des éléments */
+}
